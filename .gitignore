@@ -1,0 +1,16 @@
+# 依赖与构建产物（按试点技术栈补充）
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+.env
